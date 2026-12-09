@@ -10,10 +10,10 @@
 </p>
 
 <p>
-  <img src="https://img.shields.io/github/stars/KaganAk71/WebDraw?style=for-the-badge&color=ff0080" alt="GitHub Stars" />
-  <img src="https://img.shields.io/github/forks/KaganAk71/WebDraw?style=for-the-badge&color=00eaff" alt="GitHub Forks" />
-  <img src="https://img.shields.io/github/issues/KaganAk71/WebDraw?style=for-the-badge&color=ffe600" alt="GitHub Issues" />
-  <img src="https://img.shields.io/github/license/KaganAk71/WebDraw?style=for-the-badge&color=7CFF00" alt="License" />
+  <img src="https://img.shields.io/github/stars/KaganAk0/WebDraw?style=for-the-badge&color=ff0080" alt="GitHub Stars" />
+  <img src="https://img.shields.io/github/forks/KaganAk0/WebDraw?style=for-the-badge&color=00eaff" alt="GitHub Forks" />
+  <img src="https://img.shields.io/github/issues/KaganAk0/WebDraw?style=for-the-badge&color=ffe600" alt="GitHub Issues" />
+  <img src="https://img.shields.io/github/license/KaganAk0/WebDraw?style=for-the-badge&color=7CFF00" alt="License" />
 </p>
 
 <p>
@@ -60,7 +60,7 @@
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/KaganAk71/WebDraw.git
+   git clone https://github.com/KaganAk0/WebDraw.git
    ```
 2. Start any static file server (e.g., Python):
    ```bash
@@ -105,7 +105,7 @@ Contributions are what make the open-source community such an amazing place to l
 ### Kurulum
 1. Repoyu klonlayın:
    ```bash
-   git clone https://github.com/KaganAk71/WebDraw.git
+   git clone https://github.com/KaganAk0/WebDraw.git
    ```
 2. Herhangi bir statik sunucu ile başlatın:
    ```bash
@@ -138,11 +138,11 @@ Açık kaynak dünyasını yaşatan şey sizlerin katkılarıdır. İstediğiniz
 
 <h2 id="star-history">📈 Star History</h2>
 
-<a href="https://www.star-history.com/?repos=KaganAk71%2FWebDraw&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=KaganAk0%2FWebDraw&type=date&legend=top-left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=KaganAk71/WebDraw&type=date&theme=dark&legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=KaganAk71/WebDraw&type=date&legend=top-left" />
-    <img alt="Star History Chart" src="https://api.star-history.com/image?repos=KaganAk71/WebDraw&type=date&legend=top-left" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/image?repos=KaganAk0/WebDraw&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/image?repos=KaganAk0/WebDraw&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/image?repos=KaganAk0/WebDraw&type=date&legend=top-left" />
   </picture>
 </a>
 
@@ -154,7 +154,7 @@ Eğer bu projeyi beğendiyseniz sağ üstten `☆ Star` vererek destek olabilirs
 If you like this project, please consider giving it a `☆ Star` on GitHub to show your support!
 
 <p>
-  <a href="https://github.com/KaganAk71/WebDraw/stargazers">
-    <img src="https://img.shields.io/github/stars/KaganAk71/WebDraw?style=social" alt="Star on GitHub" />
+  <a href="https://github.com/KaganAk0/WebDraw/stargazers">
+    <img src="https://img.shields.io/github/stars/KaganAk0/WebDraw?style=social" alt="Star on GitHub" />
   </a>
 </p>
